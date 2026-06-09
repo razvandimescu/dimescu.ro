@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Personal developer portfolio site for dimescu.ro. Hand-written HTML/CSS, no JavaScript, no framework.
 
-Single production page: `index.html` (Fraunces + JetBrains Mono, dark paper palette, hero + Rinkt/Numa pillars + Field Reports + Open source · Side projects + endpiece). Writing is generated from markdown via a small pandoc pipeline (see *Build* below).
+Single production page: `index.html` (system font stacks, light warm-paper palette with oxblood accent, hero + Rinkt/Numa pillars + Field Reports + Open source · Side projects + endpiece). No web fonts, no JavaScript. Writing is generated from markdown via a small pandoc pipeline (see *Build* below).
 
 ## Development
 
@@ -65,9 +65,8 @@ Hosted on GitHub Pages with custom domain (`CNAME` → `dimescu.ro`). Push to `m
 
 ## Architecture / style conventions
 
-- **Palette**: dark warm paper (`#0c0b0f` / `#141218`) + warm ivory ink (`#f2ecd9`) + phosphor amber (`#ffa828`) + signal green (`#7ee787`) + crimson (`#ea5a42` — alarms only).
-- **Fonts**: Fraunces (variable serif, display + body) + JetBrains Mono (all monospace).
-- **Typography**: `font-variation-settings: "opsz" …, "SOFT" 30` for Fraunces at different sizes. Hero name at `opsz 144`, body at `opsz 14–18`.
+- **Palette**: light warm paper (`#f7f2e5` / `#efe8d4`) + near-black ink (`#211d12`) + oxblood accent (`#6e1423`, still named `--amber` in CSS) + deep green (`#1e7a3c`) + crimson (`#c23a22` — alarms only).
+- **Fonts**: system stacks only, no web fonts — serif `Charter / Iowan Old Style / Palatino / Georgia`, mono `ui-monospace / SF Mono / Cascadia Mono / Menlo / Consolas`.
+- **Restraint is deliberate** (anti-AI-slop pass, June 2026): no load animations, no decorative overlays/grain, no fake terminal panes, minimal hover effects. The only motion is the Numa diagram pulse (`prefers-reduced-motion` honored). Don't reintroduce ornament.
 - **Measure**: prose ~38em, page max-width 1180px.
-- **Motion**: staggered fade-up on load, ambient pulse on Numa diagram, `prefers-reduced-motion` honored.
 - **Mobile**: 900px breakpoint for grid collapses, 540px for further compression.

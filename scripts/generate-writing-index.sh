@@ -65,41 +65,30 @@ cat > "$OUT" << 'HTMLEOF_START'
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Writing — Razvan Dimescu</title>
 <meta name="description" content="Notes on automation, orchestration, and building at the protocol layer.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --paper: #0c0b0f;
-    --paper-warm: #141218;
-    --ink: #f2ecd9;
-    --ink-soft: #c4bda9;
-    --ink-muted: #7f7a6b;
-    --rule: #2b2823;
-    --rule-soft: #1c1a17;
-    --amber: #ffa828;
-    --font-serif: 'Fraunces', 'Times New Roman', serif;
-    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    --paper: #f7f2e5;
+    --paper-warm: #efe8d4;
+    --ink: #211d12;
+    --ink-soft: #57503c;
+    --ink-muted: #877e66;
+    --rule: #d6cdb4;
+    --rule-soft: #e5ddc7;
+    --amber: #6e1423;
+    --font-serif: 'Charter', 'Iowan Old Style', 'Palatino', Georgia, serif;
+    --font-mono: ui-monospace, 'SF Mono', 'Cascadia Mono', Menlo, Consolas, monospace;
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
     font-family: var(--font-serif);
-    font-variation-settings: "opsz" 18, "SOFT" 30;
     background: var(--paper);
     color: var(--ink);
     line-height: 1.7;
     min-height: 100vh;
     position: relative;
   }
-  body::before {
-    content: '';
-    position: fixed; inset: 0; z-index: 0; pointer-events: none;
-    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 0.92  0 0 0 0 0.75  0 0 0 0.08 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
-    opacity: 0.5;
-    mix-blend-mode: overlay;
-  }
 
-  a { color: var(--amber); text-decoration: none; border-bottom: 1px solid rgba(255,168,40,0.35); transition: border-color 0.2s; }
+  a { color: var(--amber); text-decoration: none; border-bottom: 1px solid rgba(110,20,35,0.35); transition: border-color 0.2s; }
   a:hover { border-bottom-color: var(--amber); }
   ::selection { background: var(--amber); color: var(--paper); }
 
@@ -139,7 +128,6 @@ cat > "$OUT" << 'HTMLEOF_START'
     color: var(--amber);
     margin-bottom: 24px;
   }
-  .archive-kicker::before { content: '— '; color: var(--ink-muted); margin-right: 4px; }
 
   h1 {
     font-family: var(--font-serif);
@@ -147,7 +135,6 @@ cat > "$OUT" << 'HTMLEOF_START'
     font-weight: 400;
     letter-spacing: -0.04em;
     line-height: 0.95;
-    font-variation-settings: "opsz" 144, "SOFT" 30;
     color: var(--ink);
     margin-bottom: 24px;
   }
@@ -161,7 +148,6 @@ cat > "$OUT" << 'HTMLEOF_START'
     line-height: 1.4;
     margin-bottom: 64px;
     max-width: 36em;
-    font-variation-settings: "opsz" 48, "SOFT" 30;
   }
 
   .post-list {
@@ -182,11 +168,6 @@ cat > "$OUT" << 'HTMLEOF_START'
     padding: 28px 0;
     border-bottom: none;
     color: var(--ink);
-    transition: padding 0.2s;
-  }
-  .post-list a:hover {
-    padding-left: 16px;
-    background: linear-gradient(90deg, rgba(255,168,40,0.04), transparent 50%);
   }
   .post-list .post-date {
     display: block;
@@ -203,7 +184,6 @@ cat > "$OUT" << 'HTMLEOF_START'
     font-weight: 400;
     letter-spacing: -0.02em;
     line-height: 1.15;
-    font-variation-settings: "opsz" 72, "SOFT" 30;
     color: var(--ink);
     margin-bottom: 6px;
     transition: color 0.2s;
@@ -215,7 +195,6 @@ cat > "$OUT" << 'HTMLEOF_START'
     font-size: 16px;
     color: var(--ink-soft);
     line-height: 1.45;
-    font-variation-settings: "opsz" 18, "SOFT" 30;
     max-width: 44em;
   }
 
